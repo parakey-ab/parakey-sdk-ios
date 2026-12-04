@@ -11614,7 +11614,21 @@
     {
       "filePath": "\/Users\/distiller\/project\/ParakeySDK\/Source\/ScanViewController.swift",
       "kind": "Array",
-      "offset": 847,
+      "offset": 1388,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/ParakeySDK\/Source\/ScanViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1424,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/distiller\/project\/ParakeySDK\/Source\/ScanViewController.swift",
+      "kind": "Array",
+      "offset": 8960,
       "length": 2,
       "value": "[]"
     },

@@ -6,7 +6,7 @@
 	<dict>
 		<key>Assets.car</key>
 		<data>
-		PXcRzNOhiJ9Z17+CRyaml0uVeQs=
+		Ydc7LEDaO32wfS4V/zUGJ3TJZME=
 		</data>
 		<key>DataModel.momd/Model.mom</key>
 		<data>
@@ -22,11 +22,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		WJQ3v8CaBIFrtqVxeHyN4bY3qSA=
+		slfzyO3lo8ZaEa5+HPvmqP/5blg=
 		</data>
 		<key>Modules/ParakeySDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		hK7XWotqyfqqGT2SXyVf6Q9A2uY=
+		hlTL6fAAkpllJUYgK6MdulMgTn8=
 		</data>
 		<key>Modules/ParakeySDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -42,11 +42,11 @@
 		</data>
 		<key>Modules/ParakeySDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		JgEKu3lfF1sndy9c7zaU/5FlHxY=
+		DXQ+u3ezT1QH2ya5dLxVABs2ZgQ=
 		</data>
 		<key>Modules/ParakeySDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		hK7XWotqyfqqGT2SXyVf6Q9A2uY=
+		hlTL6fAAkpllJUYgK6MdulMgTn8=
 		</data>
 		<key>Modules/ParakeySDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -62,7 +62,7 @@
 		</data>
 		<key>Modules/ParakeySDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		U4qD3ot94+XjB4//cp+A4WWJyFk=
+		I0CpJ+QdU33x8ntW9CpVmayA3Xg=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -133,7 +133,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Tm7szthYGenursilgkbZxXUsYfW0PFeOPMuCLbG8KAU=
+			ZWZONNQo2hdp2WqZtZeSPIekGPoA9RCKLxEqACHspRE=
 			</data>
 		</dict>
 		<key>DataModel.momd/Model.mom</key>
@@ -161,7 +161,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			BkuMFP4+aWSCuhld3eNxra9VDXOgMq50K/k2dshwcpM=
+			jM/grNp65lW/ggKtmP549ihxkpDpZg7p8mvbrSdAmqk=
 			</data>
 		</dict>
 		<key>Modules/ParakeySDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -189,14 +189,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			DHU4YmLY7OCd6zwfoRS6PYLIE+J3ZauO/cTZpsIeoIU=
+			qjRgvuRSmIgqcW79v/gP3XrQDFUjLqbLmTCqzIcLLSk=
 			</data>
 		</dict>
 		<key>Modules/ParakeySDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			BkuMFP4+aWSCuhld3eNxra9VDXOgMq50K/k2dshwcpM=
+			jM/grNp65lW/ggKtmP549ihxkpDpZg7p8mvbrSdAmqk=
 			</data>
 		</dict>
 		<key>Modules/ParakeySDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -224,7 +224,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			xitB/o1/eF2VY5XLt5mLB3GdOt7p4u4HKTZly3d96Jw=
+			x/Ql0dXqHR1+csEutd8lfGY/dypX22OIl+fN+YT0jo8=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
