@@ -1,6 +1,6 @@
 Pod::Spec.new do |spec|
   spec.name = "ParakeySDK"
-  spec.version = "2.25.9"
+  spec.version = "2.25.10"
   spec.summary = "The Parakey SDK allows your application to unlock Parakey Devices"
   spec.homepage = "https://www.parakey.co"
   spec.license = { :type => 'PROPRIETARY', :file => 'LICENSE.md' }
