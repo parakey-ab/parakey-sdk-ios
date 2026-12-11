@@ -6,10 +6,10 @@ import BackgroundTasks
 import DeveloperToolsSupport
 import Foundation
 import LocalAuthentication
-import OSLog
 import Swift
 import SwiftUI
 import UIKit
+import UserNotifications
 import _Concurrency
 import _StringProcessing
 import _SwiftConcurrencyShims
